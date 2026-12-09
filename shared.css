@@ -98,6 +98,11 @@ body::before {
 .nav-item.active { color: var(--gold-dim); background: var(--gold-glow); border-left-color: var(--gold); font-weight: 600; }
 .nav-icon { width: 15px; height: 15px; flex-shrink: 0; stroke: currentColor; fill: none; stroke-width: 1.8; }
 .sidebar-footer { padding: 1.2rem 1.6rem; border-top: 1px solid var(--border); }
+.sidebar-social { display: flex; align-items: center; gap: 0.45rem; margin-bottom: 0.9rem; }
+.sidebar-social-label { font-size: 0.6rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-light); margin-right: auto; }
+.sidebar-social a { width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--gold-dim); border: 1px solid var(--border-md); transition: all var(--transition); }
+.sidebar-social a:hover { background: var(--gold); border-color: var(--gold); color: #fff; }
+.sidebar-social svg { width: 14px; height: 14px; }
 .sidebar-user-email { font-size: 0.7rem; color: var(--text-light); margin-bottom: 0.7rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .logout-btn { width: 100%; padding: 0.5rem; background: var(--danger-pale); border: 1px solid rgba(179,38,62,0.2); color: var(--danger); border-radius: var(--radius); cursor: pointer; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; font-family: var(--font-ui); font-weight: 600; transition: all var(--transition); }
 .logout-btn:hover { background: rgba(179,38,62,0.15); }

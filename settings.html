@@ -39,7 +39,7 @@
       <div class="nav-section">System</div>
       <a class="nav-item active" href="settings.html"><svg class="nav-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</a>
     </nav>
-    <div class="sidebar-footer"><div class="sidebar-user-email" id="userEmail"></div><button class="logout-btn" onclick="doLogout()">Sign Out</button></div>
+    <div class="sidebar-footer"><div class="sidebar-social"><span class="sidebar-social-label">Follow</span><a href="https://www.facebook.com/bunonsantiniketan/" target="_blank" rel="noopener" class="" aria-label="Bunon on Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46H16.6V4.46A21 21 0 0 0 14.3 4.3c-2.28 0-3.8 1.39-3.8 3.94v2.26H8v3h2.5V21h3z"/></svg></a><a href="https://www.instagram.com/bunonsantiniketan/" target="_blank" rel="noopener" class="" aria-label="Bunon on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a></div><div class="sidebar-user-email" id="userEmail"></div><button class="logout-btn" onclick="doLogout()">Sign Out</button></div>
   </aside>
 
   <main class="main">
@@ -118,6 +118,14 @@ function renderSettingsPage() {
           <a href="https://console.firebase.google.com/project/bunan-4fd57/storage" target="_blank" style="display:flex;align-items:center;gap:0.6rem;color:var(--success);font-family:var(--font-ui);font-size:0.83rem;text-decoration:none;padding:0.6rem 0.8rem;border:1px solid var(--border-md);transition:background 0.2s;" onmouseover="this.style.background='var(--success-pale)'" onmouseout="this.style.background='transparent'">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
             Firebase Storage Console
+          </a>
+          <a href="https://www.facebook.com/bunonsantiniketan/" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:0.6rem;color:var(--gold-dim);font-family:var(--font-ui);font-size:0.83rem;text-decoration:none;padding:0.6rem 0.8rem;border:1px solid var(--border-md);transition:background 0.2s;" onmouseover="this.style.background='var(--gold-pale)'" onmouseout="this.style.background='transparent'">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46H16.6V4.46A21 21 0 0 0 14.3 4.3c-2.28 0-3.8 1.39-3.8 3.94v2.26H8v3h2.5V21h3z"/></svg>
+            Facebook — facebook.com/bunonsantiniketan
+          </a>
+          <a href="https://www.instagram.com/bunonsantiniketan/" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:0.6rem;color:var(--gold-dim);font-family:var(--font-ui);font-size:0.83rem;text-decoration:none;padding:0.6rem 0.8rem;border:1px solid var(--border-md);transition:background 0.2s;" onmouseover="this.style.background='var(--gold-pale)'" onmouseout="this.style.background='transparent'">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>
+            Instagram — @bunonsantiniketan
           </a>
         </div>
       </div>
